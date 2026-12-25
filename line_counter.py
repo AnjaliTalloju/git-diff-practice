@@ -14,7 +14,7 @@ def main():
         sys.exit(1)
     filename = sys.argv[1]
     print_file_content(filename)
-    print("Number of lines:", count_lines(filename))
+    print("Total lines:", count_lines(filename))
 
 if __name__ == "__main__":
     main()
