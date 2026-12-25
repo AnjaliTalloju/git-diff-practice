@@ -1,0 +1,5 @@
+Git tracks changes in files.
+The working tree holds my current edits.
+The staging area holds the next commit.
+HEAD points to the last commit.
+git diff shows what changed.
